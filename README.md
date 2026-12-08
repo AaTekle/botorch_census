@@ -422,8 +422,6 @@ for share in (0.10, 0.20, 0.30):
 | 20 | 0.1530 | 4 | 1.0 | 0.00 | 0.927716 |
 | 18 | 0.2092 | 4 | 1.0 | 5.00 | 0.927523 |
 
-![Validation ROC-AUC per evaluation and best value so far](optimization_progress.png)
-
 **Findings**
 
 1. **Gain over random start.** Best AUC rose from 0.924071 (best of 5 random runs) to 0.928654 (+0.0046). No 20-run random search was run for comparison.
