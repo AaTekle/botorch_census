@@ -381,8 +381,6 @@ Run 6 combined the learning rate and depth of run 4 with the regularization and 
 
 ## 6. Final model and test score
 
-The best validation score is optimistic because it is the highest of 20 scores on the same rows. The test set gives an unbiased estimate because it was not used to choose the model.
-
 1. $\theta^\star$ is the configuration with the highest validation AUC.
 2. A new model with $\theta^\star$ is trained on training + validation rows (26,048) for all 500 trees, without early stopping.
 3. The test set (6,513 rows) is scored once.
